@@ -10,6 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "core-js": "^3.45.1",
+    "package-name": "^0.1.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
     "react-icon": "^1.0.0",
